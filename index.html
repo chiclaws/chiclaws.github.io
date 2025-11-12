@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>@ChicClaws • Pedicura & Manicure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-dark">
+    <div class="container">
+       <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="img/logo.png" alt="ChicClaws Logo" class="navbar-logo-img">
+    <div class="ms-2">
+        <div class="brand-title">@ChicClaws</div>
+        <small class="text-muted d-block">Manicure • Pedicure • Pedicura Spa</small>
+    </div>
+</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        ```
+
+---
+
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios-pedicura">Pedicura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios-manicure">Manicure</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#politicas">Políticas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#precios-extra">Precios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link"><i class="fa-solid fa-calendar-check fa-lg text-pink ms-2"></i></a></li>
+                    <li class="nav-item"><a class="btn btn-cta btn-sm ms-lg-3 mt-2 mt-lg-0" href="#agendar">Agendar Cita</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="mt-nav">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="/img/Diseño sin título/1.png" class="d-block w-100 hero-img" alt="Uñas destacadas">
+                    <div class="carousel-caption text-start">
+                        <h1 class="display-5 title-hero">Pedicura & Manicure Profesional</h1>
+                        <p class="lead">Servicios premium para manos y pies. Relájate y luce espectacular.</p>
+                        <a href="#agendar" class="btn btn-cta">Agendar cita</a>
+                        <a href="https://wa.me/50585787911" target="_blank" class="btn btn-outline-cta ms-2">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/Diseño sin título/2.png" class="d-block w-100 hero-img" alt="Diseños de uñas">
+                    <div class="carousel-caption">
+                        <h2 class="display-6">Diseños elegantes y personalizados</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/img/Diseño sin título/3.png" class="d-block w-100 hero-img" alt="Spa para pies">
+                    <div class="carousel-caption">
+                        <h2 class="display-6">Experiencia Spa para tus pies</h2>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="promo-video" class="py-5 bg-darker">
+        <div class="container">
+            <h2 class="section-title text-center text-white mb-4">✨ ¡Vive la experiencia ChicClaws! ✨</h2>
+            <div class="video-3d-wrap mx-auto shadow-lg">
+                <video id="promoVideo" class="video-3d" autoplay muted loop poster="img/video-poster.jpg">
+                    <source src="/Molde F1 em apenas 1h com o Método Molde Simplificado🚀 (1).mp4" type="video/mp4"> 
+                    Tu navegador no soporta la etiqueta de video HTML5.
+                </video>
+                <div class="video-overlay">
+                    <h3 class="text-white">Especialidad en Manicure y Pedicure</h3>
+                    <p class="text-white">Resalta tu belleza con nuestro servicio de spa para uñas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="marcas" class="py-4 bg-light">
+        <div class="container">
+            <div class="brand-callout p-4 text-center rounded shadow-sm">
+                <h4 class="text-pink mb-2"><i class="fa-solid fa-gem me-2"></i> Calidad Premium Garantizada</h4>
+                <p class="text-dark mb-0">Trabajamos únicamente con las **mejores marcas del mercado** para asegurar resultados duraderos y la salud de tus uñas:</p>
+                <div class="brand-names mt-2">
+                    <span class="badge bg-dark-pink me-2">Mia Secret</span>
+                    <span class="badge bg-dark-pink me-2">Victoria</span>
+                    <span class="badge bg-dark-pink me-2">Ice Nova</span>
+                    <span class="badge bg-dark-pink me-2">Fantasy</span>
+                    <span class="badge bg-dark-pink">MC</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios-pedicura" class="py-5">
+        <div class="container">
+            <div class="section-banner mb-4" style="background-image: url(/img/10.png);">
+                <h2 class="section-title">Servicios de Pedicura <i class="fa-solid fa-shoe-prints"></i></h2>
+                <p class="text-center text-white-50">Elige tu paquete preferido o servicio adicional. ¡Tus pies merecen un spa!</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="img/1.png" alt="Pedicura Express" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Pedicura Express</h5>
+                            <p class="service-desc">Limado de uñas y limpieza de cutículas **en seco**. Perfecto para un retoque rápido.</p>
+                            <div class="prices">
+                                <span class="price-label">Precio</span>
+                                <span class="price">C$310</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Pedicura Express | Sin esmalte | C$310">Agendar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="img/2.png" alt="Pedicura Regular" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Pedicura Regular <span class="badge bg-gold">Popular</span></h5>
+                            <p class="service-desc">Limado, limpieza de cutículas, **hidratación** y **exfoliación**.</p>
+                            <div class="prices">
+                                <span class="price-label">Sin esmalte</span>
+                                <span class="price">C$360</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Esmaltado gel</span>
+                                <span class="price">C$600</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Pedicura Regular | Sin esmalte | C$360">Agendar (Sin Gel)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Pedicura Regular | Esmaltado gel | C$600">Agendar (con Gel)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/3.png" alt="Pedicura Premium" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Pedicura Premium</h5>
+                            <p class="service-desc">Incluye cuidado de **callosidades**, hidratación, exfoliación y **5 min de masajes**.</p>
+                            <div class="prices">
+                                <span class="price-label">Sin esmalte</span>
+                                <span class="price">C$530</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Esmaltado gel</span>
+                                <span class="price">C$750</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Pedicura Premium | Sin esmalte | C$530">Agendar (Sin Gel)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Pedicura Premium | Esmaltado gel | C$750">Agendar (con Gel)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/4.png" alt="Pedicura Deluxe" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Pedicura Deluxe</h5>
+                            <p class="service-desc">**Sales minerales**, hidratación, exfoliación y **milk bath** (5 min de masajes).</p>
+                            <div class="prices">
+                                <span class="price-label">Sin esmalte</span>
+                                <span class="price">C$690</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Esmaltado gel</span>
+                            <span class="price">C$930</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Pedicura Deluxe | Sin esmalte | C$690">Agendar (Sin Gel)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Pedicura Deluxe | Esmaltado gel | C$930">Agendar (con Gel)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios-manicure" class="py-5 bg-light">
+        <div class="container">
+             <div class="section-banner mb-4" style="background-image: url('/img/7.png');">
+                <h2 class="section-title">Servicios de Manicure <i class="fa-solid fa-hand-sparkles"></i></h2>
+                <p class="text-center text-white-50">Cuidado completo para tus manos y uñas con la mejor calidad.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="img/8.png" alt="Manicure Spa" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Servicio de Manicura Spa</h5>
+                            <p class="service-desc">Incluye **Jelly Spa** en manos, Exfoliación e hidratación profunda con crema y aceite.</p>
+                            <div class="prices">
+                                <span class="price-label">Precio</span>
+                                <span class="price">C$350</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Manicura Spa | C$350">Agendar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="img/9.png" alt="Esmaltado en Gel" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Esmaltado en Gel</h5>
+                            <p class="service-desc">Aplicación de color de larga duración en uñas naturales.</p>
+                            <div class="prices">
+                                <span class="price-label">Precio</span>
+                                <span class="price">C$470</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Esmaltado en Gel | C$470">Agendar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/10.png" alt="Gel Balance" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Gel Balance / Recubrimiento</h5>
+                            <p class="service-desc">Recubrimiento en uñas naturales con base rubber, acrílico o Polygel para mayor fuerza.</p>
+                            <div class="prices">
+                                <span class="price-label">Largo 1-3</span>
+                                <span class="price">C$660</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Largo 3-6</span>
+                                <span class="price">C$980</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Gel Balance | Largo 1-3 | C$660">Agendar (Largo 1-3)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Gel Balance | Largo 3-6 | C$980">Agendar (Largo 3-6)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="img//11.png" alt="Acrílicas con Tips" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Acrílicas con Tips</h5>
+                            <p class="service-desc">Construcción de uñas con acrílico para mayor durabilidad. Ver precios por largo.</p>
+                            <div class="prices">
+                                <span class="price-label">Largo 1-3</span>
+                                <span class="price">C$780</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Largo 3-6</span>
+                                <span class="price">C$1,080</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Acrílicas con Tips | Largo 1-3 | C$780">Agendar (Largo 1-3)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Acrílicas con Tips | Largo 3-6 | C$1080">Agendar (Largo 3-6)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/12.jpg" alt="Builder Gel con Tips" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Builder Gel con Tips</h5>
+                            <p class="service-desc">Uñas construidas con gel duro. Ligeras y resistentes. Ver precios por largo.</p>
+                            <div class="prices">
+                                <span class="price-label">Largo 1-3</span>
+                                <span class="price">C$800</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Largo 3-6</span>
+                                <span class="price">C$1,100</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Builder Gel con Tips | Largo 1-3 | C$800">Agendar (Largo 1-3)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Builder Gel con Tips | Largo 3-6 | C$1100">Agendar (Largo 3-6)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/13.jpg" alt="Polygel con Tips" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Polygel con Tips</h5>
+                            <p class="service-desc">Combinación de acrílico y gel, ligero y fuerte. Ver precios por largo.</p>
+                            <div class="prices">
+                                <span class="price-label">Largo 1-3</span>
+                                <span class="price">C$810</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Largo 3-6</span>
+                                <span class="price">C$1,110</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Polygel con Tips | Largo 1-3 | C$810">Agendar (Largo 1-3)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Polygel con Tips | Largo 3-6 | C$1110">Agendar (Largo 3-6)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="service-card shadow-sm">
+                        <img src="/img/14.jpg" alt="Soft Gel" class="service-img">
+                        <div class="service-body">
+                            <h5 class="service-title">Soft Gel</h5>
+                            <p class="service-desc">Extensiones de uñas con moldes prefabricados de gel completo. Rápido y natural.</p>
+                            <div class="prices">
+                                <span class="price-label">Largo 1-3</span>
+                                <span class="price">C$690</span>
+                            </div>
+                            <div class="prices">
+                                <span class="price-label">Largo 3-6</span>
+                            <span class="price">C$1,050</span>
+                            </div>
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-pink btn-add-to-form" data-service="Soft Gel | Largo 1-3 | C$690">Agendar (Largo 1-3)</button>
+                                <button class="btn btn-outline-pink btn-add-to-form" data-service="Soft Gel | Largo 3-6 | C$1050">Agendar (Largo 3-6)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    
+    <section id="precios-extra" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5"><i class="fa-solid fa-wand-magic-sparkles me-2"></i> Extras y Diseños Especiales</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="table-responsive bg-light p-4 rounded shadow-sm">
+                        <table class="table table-hover table-borderless pricing-table">
+                            <thead class="bg-pink-header">
+                                <tr>
+                                    <th scope="col">Diseño Adicional</th>
+                                    <th scope="col" class="text-end">Precio (C$)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Efecto Aurora</td>
+                                    <td class="text-end">C$150</td>
+                                </tr>
+                                <tr>
+                                    <td>Efectos Cromados</td>
+                                    <td class="text-end">C$100</td>
+                                </tr>
+                                <tr>
+                                    <td>Efecto Ojo de Gato</td>
+                                    <td class="text-end">C$180</td>
+                                </tr>
+                                <tr class="consultar-row">
+                                    <td>Relieves</td>
+                                    <td class="text-end">Consultar</td>
+                                </tr>
+                                <tr class="consultar-row">
+                                    <td>Flores 3D</td>
+                                    <td class="text-end">Consultar</td>
+                                </tr>
+                                <tr class="consultar-row">
+                                    <td>Pedrería (por unidad)</td>
+                                    <td class="text-end">Consultar</td>
+                                </tr>
+                                <tr class="consultar-row">
+                                    <td>Mano Alzada (Diseño complejo)</td>
+                                    <td class="text-end">Consultar</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="alert alert-info-pink text-center mt-3">
+                            <small class="d-block mb-1">Los precios de los servicios de construcción varían según el largo:</small>
+                            <span class="badge bg-pink me-2">Largo 1-3: Precio Base</span>
+                            <span class="badge bg-pink">Largo 3-6: Precio Superior</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="politicas" class="py-5 bg-darker text-white">
+        <div class="container">
+            <h2 class="section-title text-center text-pink mb-5">✨ Política de Citas y Cancelaciones ✨</h2>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="policy-block p-4 shadow-lg rounded">
+                        <h4 class="text-pink mb-3"><i class="fa-solid fa-credit-card me-2"></i> 1. Depósito de Reserva</h4>
+                        <p>Para asegurar tu hora, se requiere un **depósito no reembolsable del 50%** del valor total del servicio.</p>
+                        <ul>
+                            <li>El depósito se aplica al costo final de tu servicio.</li>
+                            <li>La cita solo se confirma una vez realizado el pago del depósito.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="policy-block p-4 shadow-lg rounded">
+                        <h4 class="text-pink mb-3"><i class="fa-solid fa-clock me-2"></i> 2. Puntualidad y Tolerancia</h4>
+                        <p>Apreciamos tu puntualidad para que podamos darte la atención que mereces y no afectar a los siguientes clientes.</p>
+                        <ul>
+                            <li>Tendrás una **tolerancia de 15 minutos**.</li>
+                            <li>Si llegas 16 minutos o más tarde, se considerará **No Show** y se perderá el depósito.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="policy-block p-4 shadow-lg rounded">
+                        <h4 class="text-pink mb-3"><i class="fa-solid fa-calendar-alt me-2"></i> 3. Cancelaciones y Reprogramaciones</h4>
+                        <p>Si necesitas cambiar tu cita, por favor avísanos con anticipación:</p>
+                        <ul>
+                            <li>Debes notificar con **mínimo 24 horas** de antelación.</li>
+                            <li>Solo se permite **una (1) reprogramación** con el mismo depósito.</li>
+                            <li>Si cancelas con menos de 24 horas, o no te presentas (No Show), **perderás tu depósito**.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="policy-block p-4 shadow-lg rounded">
+                        <h4 class="text-pink mb-3"><i class="fa-solid fa-notes-medical me-2"></i> 4. Salud de las Uñas</h4>
+                        <p>Tu bienestar es nuestra prioridad. Por favor, sé honesta sobre la salud de tus uñas:</p>
+                        <ul>
+                            <li>No trabajamos sobre uñas con **hongos** ni **infecciones**.</li>
+                            <li>Si tienes alguna condición, por favor avisa antes de la cita para darte la mejor recomendación.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert alert-info mt-4 text-center">
+                <p class="mb-0">Al reservar con @ChicClaws, aceptas estas políticas. ¡Gracias por tu comprensión!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="agendar" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Agendar una Cita</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="appointmentForm" class="p-4 rounded shadow-lg bg-light-pink" enctype="multipart/form-data"> 
+                        <div class="mb-3">
+                            <label for="serviceSelected" class="form-label">Servicio Seleccionado</label>
+                            <select class="form-select" id="serviceSelected" required>
+                                <option value="">Selecciona un servicio...</option>
+                                <optgroup label="Servicios de Pedicura">
+                                    <option value="Pedicura Express | Sin esmalte | C$310">Pedicura Express (C$310)</option>
+                                    <option value="Pedicura Regular | Sin esmalte | C$360">Pedicura Regular (Sin Gel) (C$360)</option>
+                                    <option value="Pedicura Regular | Esmaltado gel | C$600">Pedicura Regular (con Gel) (C$600)</option>
+                                    <option value="Pedicura Premium | Sin esmalte | C$530">Pedicura Premium (Sin Gel) (C$530)</option>
+                                    <option value="Pedicura Premium | Esmaltado gel | C$750">Pedicura Premium (con Gel) (C$750)</option>
+                                    <option value="Pedicura Deluxe | Sin esmalte | C$690">Pedicura Deluxe (Sin Gel) (C$690)</option>
+                                    <option value="Pedicura Deluxe | Esmaltado gel | C$930">Pedicura Deluxe (con Gel) (C$930)</option>
+                                </optgroup>
+                                <optgroup label="Servicios de Manicure">
+                                    <option value="Manicura Spa | C$350">Manicura Spa (C$350)</option>
+                                    <option value="Esmaltado en Gel | C$470">Esmaltado en Gel (C$470)</option>
+                                    <option value="Gel Balance | Largo 1-3 | C$660">Gel Balance (Largo 1-3) (C$660)</option>
+                                    <option value="Gel Balance | Largo 3-6 | C$980">Gel Balance (Largo 3-6) (C$980)</option>
+                                    <option value="Acrílicas con Tips | Largo 1-3 | C$780">Acrílicas con Tips (Largo 1-3) (C$780)</option>
+                                    <option value="Acrílicas con Tips | Largo 3-6 | C$1080">Acrílicas con Tips (Largo 3-6) (C$1080)</option>
+                                    <option value="Builder Gel con Tips | Largo 1-3 | C$800">Builder Gel con Tips (Largo 1-3) (C$800)</option>
+                                    <option value="Builder Gel con Tips | Largo 3-6 | C$1100">Builder Gel con Tips (Largo 3-6) (C$1100)</option>
+                                    <option value="Polygel con Tips | Largo 1-3 | C$810">Polygel con Tips (Largo 1-3) (C$810)</option>
+                                    <option value="Polygel con Tips | Largo 3-6 | C$1110">Polygel con Tips (Largo 3-6) (C$1110)</option>
+                                    <option value="Soft Gel | Largo 1-3 | C$690">Soft Gel (Largo 1-3) (C$690)</option>
+                                    <option value="Soft Gel | Largo 3-6 | C$1050">Soft Gel (Largo 3-6) (C$1050)</option>
+                                </optgroup>
+                                <optgroup label="Extras y Diseños">
+                                    <option value="Extra: Efecto Aurora | C$150">Extra: Efecto Aurora (C$150)</option>
+                                    <option value="Extra: Efectos Cromados | C$100">Extra: Efectos Cromados (C$100)</option>
+                                    <option value="Extra: Efecto Ojo de Gato | C$180">Extra: Efecto Ojo de Gato (C$180)</option>
+                                    <option value="Extra: Relieves | Consultar">Extra: Relieves (Consultar)</option>
+                                    <option value="Extra: Flores 3D | Consultar">Extra: Flores 3D (Consultar)</option>
+                                    <option value="Extra: Pedrería | Consultar">Extra: Pedrería (Consultar)</option>
+                                    <option value="Extra: Mano Alzada | Consultar">Extra: Mano Alzada (Consultar)</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="clientName" class="form-label">Tu Nombre Completo</label>
+                                <input type="text" class="form-control" id="clientName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="clientPhone" class="form-label">Teléfono (WhatsApp)</label>
+                                <input type="tel" class="form-control" id="clientPhone" placeholder="Ej: 88887777" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="appointmentDate" class="form-label">Fecha Deseada</label>
+                                <input type="text" class="form-control" id="appointmentDate" required placeholder="Selecciona una fecha">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="appointmentTime" class="form-label">Hora Deseada</label>
+                                <input type="text" class="form-control" id="appointmentTime" required placeholder="Selecciona una hora">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="designImage" class="form-label">Adjuntar Imagen de Diseño (Opcional)</label>
+                            <input class="form-control" type="file" id="designImage" accept="image/*">
+                            <small class="form-text text-muted">Sube una foto del diseño que te gustaría.</small>
+                        </div>
+                        <div class="mb-3">
+                            <label for="notes" class="form-label">Notas Adicionales (Dirección, Retiro, etc.)</label>
+                            <textarea class="form-control" id="notes" rows="3"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-cta btn-lg">Enviar Solicitud de Cita</button>
+                        </div>
+                        <div id="formMessage" class="mt-3 text-center d-none alert"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <footer class="footer mt-auto py-4 bg-darker text-white">
+    <div class="container text-center">
+        <p class="mb-1">&copy; 2025 @ChicClaws. Todos los derechos reservados.</p>
+        
+        <p class="mb-3 small">
+            Derechos reservados a Jezer Balladares, desarrollador web y software independiente.
+            <a href="https://wa.me/50582246593?text=Hola,%20me%20gustaría%20obtener%20mi%20página%20web%20profesional%20ahora." 
+               target="_blank" 
+               class="text-info text-decoration-none d-block mt-1">
+                Obtener tu página web profesional ahora
+            </a>
+        </p>
+        
+        <p class="small">Ubicación: Managua, Nicaragua.</p>
+        
+        <div class="social-links">
+            <a href="https://www.instagram.com/chicclaws_nic?igsh=aXBwZnhvcWxjdXNw" target="_blank" class="text-white me-3">
+                <i class="fab fa-instagram fa-lg"></i>
+            </a>
+            <a href="https://wa.me/50582246593" target="_blank" class="text-white me-3">
+                <i class="fab fa-whatsapp fa-lg"></i>
+            </a>
+            <a href="https://www.facebook.com/share/16H66GT5xn/" target="_blank" class="text-white me-3">
+                <i class="fab fa-facebook-f fa-lg"></i>
+            </a>
+            <a href="https://www.tiktok.com/@chicclaws_nic?_r=1&_t=ZM-91FNLvuANvI" target="_blank" class="text-white">
+                <i class="fab fa-tiktok fa-lg"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/es.js"></script> <script src="script.js"></script>
+</body>
+</html>
